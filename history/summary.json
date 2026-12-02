@@ -12,8 +12,8 @@
     "uptimeYear": "97.02%",
     "time": 1103,
     "timeDay": 635,
-    "timeWeek": 939,
-    "timeMonth": 1097,
+    "timeWeek": 937,
+    "timeMonth": 1108,
     "timeYear": 1115,
     "dailyMinutesDown": {
       "2026-06-16": 482,
@@ -73,9 +73,9 @@
     "uptimeYear": "97.14%",
     "time": 843,
     "timeDay": 644,
-    "timeWeek": 771,
-    "timeMonth": 869,
-    "timeYear": 855,
+    "timeWeek": 766,
+    "timeMonth": 868,
+    "timeYear": 856,
     "dailyMinutesDown": {
       "2026-06-17": 594,
       "2026-06-16": 0,
@@ -126,16 +126,16 @@
     "url": "https://2da.cl",
     "icon": "https://icons.duckduckgo.com/ip3/2da.cl.ico",
     "slug": "segunda-cia-bomberos",
-    "status": "down",
-    "uptime": "99.73%",
-    "uptimeDay": "88.50%",
-    "uptimeWeek": "94.79%",
-    "uptimeMonth": "98.10%",
-    "uptimeYear": "98.69%",
+    "status": "up",
+    "uptime": "99.69%",
+    "uptimeDay": "14.25%",
+    "uptimeWeek": "84.18%",
+    "uptimeMonth": "95.66%",
+    "uptimeYear": "98.49%",
     "time": 750,
-    "timeDay": 0,
-    "timeWeek": 642,
-    "timeMonth": 667,
+    "timeDay": 597,
+    "timeWeek": 622,
+    "timeMonth": 663,
     "timeYear": 762,
     "dailyMinutesDown": {
       "2026-04-11": 20,
@@ -191,7 +191,8 @@
       "2026-11-08": 305,
       "2026-11-30": 46,
       "2026-11-29": 314,
-      "2026-12-01": 166
+      "2026-12-02": 497,
+      "2026-12-01": 738
     }
   },
   {
@@ -199,16 +200,16 @@
     "url": "https://bomberoscoyhaique.cl",
     "icon": "https://icons.duckduckgo.com/ip3/bomberoscoyhaique.cl.ico",
     "slug": "bomberos-coyhaique",
-    "status": "down",
-    "uptime": "99.75%",
-    "uptimeDay": "88.83%",
-    "uptimeWeek": "94.88%",
-    "uptimeMonth": "98.82%",
-    "uptimeYear": "98.78%",
-    "time": 703,
-    "timeDay": 0,
-    "timeWeek": 875,
-    "timeMonth": 1269,
+    "status": "up",
+    "uptime": "99.71%",
+    "uptimeDay": "14.59%",
+    "uptimeWeek": "84.28%",
+    "uptimeMonth": "96.38%",
+    "uptimeYear": "98.58%",
+    "time": 702,
+    "timeDay": 479,
+    "timeWeek": 846,
+    "timeMonth": 1262,
     "timeYear": 710,
     "dailyMinutesDown": {
       "2026-04-09": 41,
@@ -262,7 +263,8 @@
       "2026-10-26": 142,
       "2026-11-30": 46,
       "2026-11-29": 309,
-      "2026-12-01": 161
+      "2026-12-02": 497,
+      "2026-12-01": 733
     }
   },
   {
@@ -270,16 +272,16 @@
     "url": "https://grifos.cl",
     "icon": "https://icons.duckduckgo.com/ip3/grifos.cl.ico",
     "slug": "grifos",
-    "status": "down",
-    "uptime": "99.73%",
-    "uptimeDay": "89.16%",
-    "uptimeWeek": "94.98%",
-    "uptimeMonth": "98.84%",
-    "uptimeYear": "98.72%",
+    "status": "up",
+    "uptime": "99.69%",
+    "uptimeDay": "14.93%",
+    "uptimeWeek": "84.37%",
+    "uptimeMonth": "96.40%",
+    "uptimeYear": "98.51%",
     "time": 676,
-    "timeDay": 0,
-    "timeWeek": 652,
-    "timeMonth": 680,
+    "timeDay": 573,
+    "timeWeek": 595,
+    "timeMonth": 674,
     "timeYear": 669,
     "dailyMinutesDown": {
       "2026-03-30": 60,
@@ -340,7 +342,8 @@
       "2026-10-26": 137,
       "2026-11-30": 46,
       "2026-11-29": 304,
-      "2026-12-01": 156
+      "2026-12-02": 497,
+      "2026-12-01": 728
     }
   }
 ]
