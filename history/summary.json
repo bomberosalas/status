@@ -128,8 +128,8 @@
     "slug": "segunda-cia-bomberos",
     "status": "down",
     "uptime": "99.69%",
-    "uptimeDay": "99.30%",
-    "uptimeWeek": "99.90%",
+    "uptimeDay": "99.26%",
+    "uptimeWeek": "99.89%",
     "uptimeMonth": "96.34%",
     "uptimeYear": "98.49%",
     "time": 750,
@@ -192,7 +192,7 @@
       "2026-11-29": 314,
       "2026-12-02": 497,
       "2026-12-01": 738,
-      "2026-12-11": 10
+      "2026-12-11": 11
     }
   },
   {
@@ -202,8 +202,8 @@
     "slug": "bomberos-coyhaique",
     "status": "down",
     "uptime": "99.71%",
-    "uptimeDay": "99.63%",
-    "uptimeWeek": "99.95%",
+    "uptimeDay": "99.59%",
+    "uptimeWeek": "99.94%",
     "uptimeMonth": "96.37%",
     "uptimeYear": "98.59%",
     "time": 702,
@@ -264,7 +264,7 @@
       "2026-11-29": 309,
       "2026-12-02": 497,
       "2026-12-01": 733,
-      "2026-12-11": 5
+      "2026-12-11": 6
     }
   },
   {
@@ -274,8 +274,8 @@
     "slug": "grifos",
     "status": "down",
     "uptime": "99.69%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "96.40%",
     "uptimeYear": "98.53%",
     "time": 675,
